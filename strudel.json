@@ -1,4 +1,3 @@
 {
-  "_base": "https://raw.githubusercontent.com/hewasnotinvited/strudel/main/",
-  "prim": ["prim.wav"]
+  "prim": ["/prim.wav"]
 }
